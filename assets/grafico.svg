@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470">
+<rect width="800" height="470" fill="#14060a"/>
+<text x="60" y="56" fill="#fff6e8" font-size="26" font-family="sans-serif" font-weight="bold">ARA 239 · Rádio Comunitária</text>
+<text x="60" y="84" fill="#d8a97e" font-size="15" font-family="sans-serif">Rádio Voz do Bairro FM 87,9 (fictícia) · agora 10:20 · no ar: Manhã de Música</text>
+<text x="60" y="133" fill="#d8a97e" font-size="13" font-family="monospace">06:00</text>
+<rect x="60" y="116" width="90" height="24" rx="8" fill="#ffb347" opacity="0.45"/>
+<text x="160" y="133" fill="#fff6e8" font-size="14" font-family="sans-serif">Bom Dia, Bairro · Dona Cida</text>
+<text x="60" y="175" fill="#d8a97e" font-size="13" font-family="monospace">08:00</text>
+<rect x="150" y="158" width="46" height="24" rx="8" fill="#ff7a59" opacity="0.45"/>
+<text x="206" y="175" fill="#fff6e8" font-size="14" font-family="sans-serif">Jornal da Manhã · Rafael Prado</text>
+<text x="60" y="217" fill="#d8a97e" font-size="13" font-family="monospace">09:00</text>
+<rect x="196" y="200" width="90" height="24" rx="8" fill="#ffd166" opacity="1"/>
+<text x="296" y="217" fill="#fff6e8" font-size="14" font-family="sans-serif">Manhã de Música · Lúcia Mendes</text>
+<text x="60" y="259" fill="#d8a97e" font-size="13" font-family="monospace">11:30</text>
+<rect x="309" y="242" width="68" height="24" rx="8" fill="#e85d75" opacity="0.45"/>
+<text x="387" y="259" fill="#fff6e8" font-size="14" font-family="sans-serif">Almoço com Viola · Seu Zé</text>
+<text x="60" y="301" fill="#d8a97e" font-size="13" font-family="monospace">13:00</text>
+<rect x="377" y="284" width="91" height="24" rx="8" fill="#f4a261" opacity="0.45"/>
+<text x="478" y="301" fill="#fff6e8" font-size="14" font-family="sans-serif">Tarde Jovem · Bia Santos</text>
+<text x="60" y="343" fill="#d8a97e" font-size="13" font-family="monospace">15:00</text>
+<rect x="468" y="326" width="45" height="24" rx="8" fill="#ffb347" opacity="0.45"/>
+<text x="523" y="343" fill="#fff6e8" font-size="14" font-family="sans-serif">Esporte Local · Rafael Prado</text>
+<text x="60" y="385" fill="#d8a97e" font-size="13" font-family="monospace">19:00</text>
+<rect x="649" y="368" width="91" height="24" rx="8" fill="#c77dff" opacity="0.45"/>
+<text x="750" y="385" fill="#fff6e8" font-size="14" font-family="sans-serif">Noite de Seresta · Dona Cida</text>
+<line x1="256" y1="104" x2="256" y2="424" stroke="#ff3b30" stroke-width="2"/>
+<text x="232" y="444" fill="#ff8b80" font-size="13" font-family="sans-serif">agora 10:20</text>
+<text x="60" y="444" fill="#a97e5e" font-size="13" font-family="sans-serif">demo fictícia local</text>
+</svg>
