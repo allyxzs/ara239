@@ -1,0 +1,15 @@
+{
+  "emissora": "Rádio Comunitária do Alto da Serra (fictícia)",
+  "agora": "14:10",
+  "programas": [
+    {"nome": "Despertar da Serra", "locutor": "João Pedro", "inicio": "05:30", "fim": "07:30", "participacao": true},
+    {"nome": "Notícias da Serra", "locutor": "Marta Vieira", "inicio": "07:30", "fim": "08:30", "participacao": false},
+    {"nome": "Feira e Preços", "locutor": "João Pedro", "inicio": "08:30", "fim": "10:00", "participacao": true},
+    {"nome": "Tarde de Forró", "locutor": "Cleusa Ramos", "inicio": "14:00", "fim": "16:00", "participacao": true},
+    {"nome": "Voz da Comunidade", "locutor": "Marta Vieira", "inicio": "18:00", "fim": "19:00", "participacao": true}
+  ],
+  "recados": [
+    {"ouvinte": "Seu Antônio", "texto": "A estrada do bairro ficou boa depois da patrola, obrigado pela cobrança na rádio."},
+    {"ouvinte": "Jovem ouvinte", "texto": "Toca um forró das antigas para minha avó que faz 80 anos hoje!"}
+  ]
+}
